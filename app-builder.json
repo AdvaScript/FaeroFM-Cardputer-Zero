@@ -1,0 +1,23 @@
+{
+  "package_name": "faerofm",
+  "version": "1.3.0",
+  "app_name": "FaeroFM",
+  "bin_name": "app.py",
+  "description": "Internet radio for M5Stack Cardputer Zero",
+  "store": {
+    "summary": "Listen to FaeroFM, request a song and turn your Zero into a bedside display.",
+    "description": "Unofficial FaeroFM client. Press Space for live radio, H for recent tracks or S to search the catalog. Rate songs, view the request queue and browse the weekly chart. NAOD dims the screen on charge and shows cover art, artist, clock and battery. English, Ukrainian and Russian interfaces. Requires Wi-Fi. Uses Cloudflare to check the IP region at launch and every 15 minutes. Unavailable in BY, BF, BI, CU, ER, IR, KP, ML, NE, NI, RU and SD or when the check fails. Playback starts only on request. System volume changes require confirmation.",
+    "categories": ["Media", "Radio & Comms"],
+    "share_code": "FAFM",
+    "author": {"display_name":"AdvaScriptCC","github":"AdvaScript"},
+    "license": "AGPL-3.0-only",
+    "source_repo": "https://github.com/AdvaScript/FaeroFM-Cardputer-Zero",
+    "icon":"docs/store-icon.png",
+    "screenshots":["screenshots/player.png","screenshots/naod.png","screenshots/history.png","screenshots/list.png","screenshots/standby.png","screenshots/language.png"],
+    "locales": {
+      "uk":{"title":"FaeroFM","summary":"Слухайте ефір, замовляйте пісні та стежте за історією треків на Zero."},
+      "ru":{"title":"FaeroFM","summary":"Слушайте эфир, заказывайте песни и следите за историей треков на Zero."}
+    },
+    "permissions":{"camera":false,"microphone":false,"imu":false,"network":true,"additional_hardware":false,"background_service":false,"external_display":false}
+  }
+}

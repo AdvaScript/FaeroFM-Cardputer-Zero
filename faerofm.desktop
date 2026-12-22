@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FaeroFM
+Exec=/usr/lib/faerofm/app.py
+Icon=share/images/faerofm-logo.png
+Terminal=false
+Categories=AudioVideo;
+StartupNotify=false
