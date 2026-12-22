@@ -7,7 +7,7 @@ app="$root/usr/lib/faerofm"
 launcher="$root/usr/share/APPLaunch"
 mkdir -p "$root/DEBIAN" "$app" "$launcher/applications" "$launcher/share/images"
 install -m755 app.py "$app/"
-export SOURCE_DATE_EPOCH=1797984000
+export SOURCE_DATE_EPOCH=1797980400
 install -m644 ui.py extras.py radio.py prefs.py strings.txt LICENSE LICENSING.md README.md "$app/"
 cp -R assets "$app/"
 chmod 644 "$app"/assets/*
