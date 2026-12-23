@@ -92,6 +92,14 @@ cd FaeroFM-Cardputer-Zero
 
 For checks, install Python 3.11+, Pillow 10+, NumPy, curl and mpg123. Run `python3 test.py` followed by `python3 features.py` for the interface, then `python3 probe.py` for a live MP3 decode into memory. The checks require network access and never open the speaker. The device runtime also uses evdev, RGB565 framebuffer output and PulseAudio-compatible audio.
 
+## Commercial use and source code
+
+**Commercial use is permitted under the [GNU AGPL v3.0 only](LICENSE).** You may sell copies, but you may not distribute this covered code or a modified version under proprietary terms that deny recipients their AGPL rights.
+
+If you distribute a modified version, license the covered work under the AGPL. When distributing binaries, provide the Corresponding Source to recipients using a method permitted by section 6. If you modify the program and your version supports remote interaction over a network, prominently offer those users free access to its Corresponding Source under section 13.
+
+This summary adds no restrictions to the license.
+
 ## Credits
 
 **[AdvaScriptCC](https://github.com/AdvaScript)** built the Cardputer Zero client with help from **Codex**. **[madebydimas](https://github.com/MadebyDimas/FaeroFM)** created the station and web player. The [iOS 6 client](https://github.com/tweedlexdev/FaeroFM-iOS6) was another reference for bringing the station to small screens.
